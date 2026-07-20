@@ -1,0 +1,541 @@
+[
+{
+"sport":"Cricket",
+"difficulty":"Easy",
+"fact":"India won the ICC Cricket World Cup in 2011.",
+"question":"Which country won the ICC Cricket World Cup in 2011?",
+"answer":"India",
+"explanation":"India defeated Sri Lanka by six wickets in the final at Wankhede Stadium."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Easy",
+"fact":"Sachin Tendulkar scored 100 international centuries during his career.",
+"question":"Who scored 100 international centuries during his cricket career?",
+"answer":"Sachin Tendulkar",
+"explanation":"Sachin Tendulkar is the only player to score 100 international centuries."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Easy",
+"fact":"Australia has won the ICC Cricket World Cup six times.",
+"question":"Which country has won the ICC Cricket World Cup six times?",
+"answer":"Australia",
+"explanation":"Australia is the most successful team in Cricket World Cup history."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Easy",
+"fact":"Virat Kohli won the ICC Men's ODI Cricketer of the Decade award.",
+"question":"Who won the ICC Men's ODI Cricketer of the Decade award?",
+"answer":"Virat Kohli",
+"explanation":"Virat Kohli received the ICC Men's ODI Cricketer of the Decade award in 2020."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Easy",
+"fact":"The first ICC Cricket World Cup was held in 1975.",
+"question":"In which year was the first ICC Cricket World Cup held?",
+"answer":"1975",
+"explanation":"England hosted the inaugural ICC Cricket World Cup in 1975."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Medium",
+"fact":"Rohit Sharma scored five centuries in the ICC Cricket World Cup 2019.",
+"question":"Who scored five centuries in the ICC Cricket World Cup 2019?",
+"answer":"Rohit Sharma",
+"explanation":"Rohit Sharma set the record for most centuries in a single Cricket World Cup edition."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Medium",
+"fact":"MS Dhoni captained India to the ICC Cricket World Cup title in 2011.",
+"question":"Who captained India to the ICC Cricket World Cup title in 2011?",
+"answer":"MS Dhoni",
+"explanation":"MS Dhoni hit the winning six in the final against Sri Lanka."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Medium",
+"fact":"The ICC Men's T20 World Cup was first held in 2007.",
+"question":"In which year was the first ICC Men's T20 World Cup held?",
+"answer":"2007",
+"explanation":"India won the inaugural ICC Men's T20 World Cup in South Africa."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Medium",
+"fact":"Jasprit Bumrah is India's leading fast bowler across all formats in recent years.",
+"question":"Who is regarded as India's leading fast bowler across all formats in recent years?",
+"answer":"Jasprit Bumrah",
+"explanation":"Jasprit Bumrah has consistently been one of the world's best fast bowlers."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Medium",
+"fact":"England won the ICC Cricket World Cup in 2019.",
+"question":"Which country won the ICC Cricket World Cup in 2019?",
+"answer":"England",
+"explanation":"England defeated New Zealand on boundary count after a tied Super Over."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Hard",
+"fact":"Muttiah Muralitharan took 800 Test wickets during his career.",
+"question":"Who took 800 Test wickets during his cricket career?",
+"answer":"Muttiah Muralitharan",
+"explanation":"Muralitharan holds the record for the most wickets in Test cricket."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Hard",
+"fact":"Brian Lara scored 400 not out in a Test innings.",
+"question":"Who scored 400 not out in a Test innings?",
+"answer":"Brian Lara",
+"explanation":"Brian Lara holds the record for the highest individual score in Test cricket."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Hard",
+"fact":"The ICC World Test Championship was introduced in 2019.",
+"question":"In which year was the ICC World Test Championship introduced?",
+"answer":"2019",
+"explanation":"The ICC introduced the World Test Championship to add greater context to Test cricket."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Hard",
+"fact":"South Africa won the ICC World Test Championship Final in 2025.",
+"question":"Which country won the ICC World Test Championship Final in 2025?",
+"answer":"South Africa",
+"explanation":"South Africa defeated Australia to win their maiden ICC World Test Championship title."
+},
+
+{
+"sport":"Cricket",
+"difficulty":"Hard",
+"fact":"Lasith Malinga became the first bowler to take four wickets in four consecutive balls in both ODI and T20I cricket.",
+"question":"Who became the first bowler to take four wickets in four consecutive balls in both ODI and T20I cricket?",
+"answer":"Lasith Malinga",
+"explanation":"Lasith Malinga achieved this rare feat in both ODI and T20 International cricket."
+},
+
+{
+"sport":"Football",
+"difficulty":"Easy",
+"fact":"Lionel Messi won the FIFA World Cup in 2022.",
+"question":"Who won the FIFA World Cup in 2022 with Argentina?",
+"answer":"Lionel Messi",
+"explanation":"Lionel Messi captained Argentina to their third FIFA World Cup title in 2022."
+},
+
+{
+"sport":"Football",
+"difficulty":"Easy",
+"fact":"Cristiano Ronaldo has won five Ballon d'Or awards.",
+"question":"Who has won five Ballon d'Or awards?",
+"answer":"Cristiano Ronaldo",
+"explanation":"Cristiano Ronaldo has won the prestigious Ballon d'Or award five times."
+},
+
+{
+"sport":"Football",
+"difficulty":"Easy",
+"fact":"Brazil has won the FIFA World Cup five times.",
+"question":"Which country has won the FIFA World Cup five times?",
+"answer":"Brazil",
+"explanation":"Brazil is the most successful nation in FIFA World Cup history with five titles."
+},
+
+{
+"sport":"Football",
+"difficulty":"Easy",
+"fact":"The FIFA World Cup is held every four years.",
+"question":"How often is the FIFA World Cup held?",
+"answer":"Four Years",
+"explanation":"The FIFA World Cup is conducted once every four years."
+},
+
+{
+"sport":"Football",
+"difficulty":"Easy",
+"fact":"Kylian Mbappe won the FIFA World Cup in 2018.",
+"question":"Who won the FIFA World Cup in 2018 with France?",
+"answer":"Kylian Mbappe",
+"explanation":"Mbappe played a vital role in France's 2018 FIFA World Cup victory."
+},
+
+{
+"sport":"Football",
+"difficulty":"Medium",
+"fact":"Spain won the FIFA World Cup in 2010.",
+"question":"Which country won the FIFA World Cup in 2010?",
+"answer":"Spain",
+"explanation":"Spain defeated the Netherlands 1-0 in the final."
+},
+
+{
+"sport":"Football",
+"difficulty":"Medium",
+"fact":"Manchester City won the UEFA Champions League in 2023.",
+"question":"Which club won the UEFA Champions League in 2023?",
+"answer":"Manchester City",
+"explanation":"Manchester City defeated Inter Milan to win their first UEFA Champions League title."
+},
+
+{
+"sport":"Football",
+"difficulty":"Medium",
+"fact":"Pele won three FIFA World Cups.",
+"question":"Who won three FIFA World Cups as a player?",
+"answer":"Pele",
+"explanation":"Pele remains the only player to win three FIFA World Cups."
+},
+
+{
+"sport":"Football",
+"difficulty":"Medium",
+"fact":"The first FIFA World Cup was held in 1930.",
+"question":"When was the first FIFA World Cup held?",
+"answer":"1930",
+"explanation":"Uruguay hosted and won the inaugural FIFA World Cup."
+},
+
+{
+"sport":"Football",
+"difficulty":"Medium",
+"fact":"Argentina won the FIFA World Cup in 1986.",
+"question":"Which country won the FIFA World Cup in 1986?",
+"answer":"Argentina",
+"explanation":"Argentina won under Diego Maradona's captaincy."
+},
+
+{
+"sport":"Football",
+"difficulty":"Hard",
+"fact":"Uruguay won the first FIFA World Cup in 1930.",
+"question":"Which country won the first FIFA World Cup?",
+"answer":"Uruguay",
+"explanation":"Uruguay became the inaugural FIFA World Cup champions."
+},
+
+{
+"sport":"Football",
+"difficulty":"Hard",
+"fact":"Germany won the FIFA World Cup in 2014.",
+"question":"Which country won the FIFA World Cup in 2014?",
+"answer":"Germany",
+"explanation":"Germany defeated Argentina 1-0 in the final."
+},
+
+{
+"sport":"Football",
+"difficulty":"Hard",
+"fact":"Real Madrid has won the most UEFA Champions League titles.",
+"question":"Which club has won the most UEFA Champions League titles?",
+"answer":"Real Madrid",
+"explanation":"Real Madrid is the most successful club in UEFA Champions League history."
+},
+
+{
+"sport":"Football",
+"difficulty":"Hard",
+"fact":"The UEFA Champions League began in 1955.",
+"question":"In which year did the UEFA Champions League begin?",
+"answer":"1955",
+"explanation":"It was originally known as the European Cup."
+},
+
+{
+"sport":"Football",
+"difficulty":"Hard",
+"fact":"Diego Maradona captained Argentina to the FIFA World Cup title in 1986.",
+"question":"Who captained Argentina to the FIFA World Cup title in 1986?",
+"answer":"Diego Maradona",
+"explanation":"Maradona delivered one of the greatest World Cup performances in 1986."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Easy",
+"fact":"Roger Federer won 20 Grand Slam singles titles.",
+"question":"Who won 20 Grand Slam singles titles?",
+"answer":"Roger Federer",
+"explanation":"Roger Federer won 20 Grand Slam singles championships."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Easy",
+"fact":"Novak Djokovic has won 24 Grand Slam singles titles.",
+"question":"Who has won 24 Grand Slam singles titles?",
+"answer":"Novak Djokovic",
+"explanation":"Novak Djokovic holds the record for the most men's Grand Slam singles titles."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Easy",
+"fact":"Wimbledon is played on grass courts.",
+"question":"Which Grand Slam tournament is played on grass courts?",
+"answer":"Wimbledon",
+"explanation":"Wimbledon is the oldest tennis tournament and is played on grass."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Easy",
+"fact":"The Australian Open is played in Melbourne.",
+"question":"Which city hosts the Australian Open?",
+"answer":"Melbourne",
+"explanation":"Melbourne hosts the Australian Open annually."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Easy",
+"fact":"Rafael Nadal is known as the King of Clay.",
+"question":"Who is known as the King of Clay?",
+"answer":"Rafael Nadal",
+"explanation":"Nadal has won the French Open a record number of times."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Medium",
+"fact":"Steffi Graf won the Golden Slam in 1988.",
+"question":"Who won the Golden Slam in 1988?",
+"answer":"Steffi Graf",
+"explanation":"Steffi Graf remains the only player to achieve the Golden Slam in a calendar year."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Medium",
+"fact":"The US Open is played on hard courts.",
+"question":"Which Grand Slam is played on hard courts in New York?",
+"answer":"US Open",
+"explanation":"The US Open is held annually in New York."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Medium",
+"fact":"Serena Williams won 23 Grand Slam singles titles.",
+"question":"Who won 23 Grand Slam singles titles in women's tennis?",
+"answer":"Serena Williams",
+"explanation":"Serena Williams is one of the greatest tennis players of all time."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Medium",
+"fact":"The French Open is played on clay courts.",
+"question":"Which Grand Slam tournament is played on clay courts?",
+"answer":"French Open",
+"explanation":"The French Open is held annually in Paris."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Medium",
+"fact":"The Davis Cup is an international men's team tennis competition.",
+"question":"Which competition is known as the men's Tennis World Cup?",
+"answer":"Davis Cup",
+"explanation":"The Davis Cup is the premier international men's team event."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Hard",
+"fact":"Margaret Court won 24 Grand Slam singles titles.",
+"question":"Who won 24 Grand Slam singles titles in women's tennis?",
+"answer":"Margaret Court",
+"explanation":"Margaret Court holds the all-time record."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Hard",
+"fact":"Rod Laver won two calendar Grand Slams.",
+"question":"Who won two calendar Grand Slams in men's tennis?",
+"answer":"Rod Laver",
+"explanation":"Rod Laver achieved this feat in 1962 and 1969."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Hard",
+"fact":"Wimbledon began in 1877.",
+"question":"In which year did Wimbledon begin?",
+"answer":"1877",
+"explanation":"Wimbledon is the oldest tennis tournament in the world."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Hard",
+"fact":"Carlos Alcaraz won Wimbledon in 2023.",
+"question":"Who won the Wimbledon men's singles title in 2023?",
+"answer":"Carlos Alcaraz",
+"explanation":"Carlos Alcaraz defeated Novak Djokovic in the final."
+},
+
+{
+"sport":"Tennis",
+"difficulty":"Hard",
+"fact":"Novak Djokovic completed the Career Grand Slam.",
+"question":"Who completed the Career Grand Slam among active men's players?",
+"answer":"Novak Djokovic",
+"explanation":"Djokovic has won all four Grand Slam tournaments."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Easy",
+"fact":"The first modern Olympic Games were held in 1896.",
+"question":"In which year were the first modern Olympic Games held?",
+"answer":"1896",
+"explanation":"Athens hosted the first modern Olympics in 1896."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Easy",
+"fact":"The Olympic Games are held every four years.",
+"question":"How often are the Olympic Games held?",
+"answer":"Four Years",
+"explanation":"The Summer Olympic Games are conducted every four years."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Easy",
+"fact":"Paris hosted the 2024 Olympic Games.",
+"question":"Which city hosted the 2024 Olympic Games?",
+"answer":"Paris",
+"explanation":"Paris hosted the Summer Olympics in 2024."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Easy",
+"fact":"The Olympic symbol consists of five rings.",
+"question":"How many rings are present in the Olympic symbol?",
+"answer":"Five",
+"explanation":"The five rings represent the inhabited continents."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Easy",
+"fact":"Athens hosted the first modern Olympic Games.",
+"question":"Which city hosted the first modern Olympic Games?",
+"answer":"Athens",
+"explanation":"Athens hosted the inaugural modern Olympics in 1896."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Medium",
+"fact":"The International Olympic Committee was founded in 1894.",
+"question":"In which year was the International Olympic Committee founded?",
+"answer":"1894",
+"explanation":"The IOC was established by Pierre de Coubertin."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Medium",
+"fact":"Tokyo hosted the 2020 Olympic Games.",
+"question":"Which city hosted the delayed 2020 Olympic Games?",
+"answer":"Tokyo",
+"explanation":"Tokyo hosted the Games in 2021 due to the pandemic."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Medium",
+"fact":"Michael Phelps won 28 Olympic medals.",
+"question":"Who won 28 Olympic medals?",
+"answer":"Michael Phelps",
+"explanation":"Michael Phelps is the most decorated Olympian of all time."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Medium",
+"fact":"Usain Bolt won eight Olympic gold medals.",
+"question":"Who won eight Olympic gold medals in athletics?",
+"answer":"Usain Bolt",
+"explanation":"Usain Bolt dominated sprint events across three Olympics."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Medium",
+"fact":"The Olympic motto is Faster Higher Stronger Together.",
+"question":"What is the Olympic motto?",
+"answer":"Faster Higher Stronger Together",
+"explanation":"The word Together was officially added in 2021."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Hard",
+"fact":"Pierre de Coubertin founded the modern Olympic Games.",
+"question":"Who founded the modern Olympic Games?",
+"answer":"Pierre de Coubertin",
+"explanation":"Pierre de Coubertin revived the Olympic movement."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Hard",
+"fact":"Lausanne is the headquarters of the International Olympic Committee.",
+"question":"Which city is the headquarters of the IOC?",
+"answer":"Lausanne",
+"explanation":"The IOC headquarters is located in Lausanne, Switzerland."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Hard",
+"fact":"Los Angeles will host the 2028 Olympic Games.",
+"question":"Which city will host the 2028 Olympic Games?",
+"answer":"Los Angeles",
+"explanation":"Los Angeles will host the Summer Olympics in 2028."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Hard",
+"fact":"Sydney hosted the Olympic Games in 2000.",
+"question":"Which city hosted the Olympic Games in 2000?",
+"answer":"Sydney",
+"explanation":"Sydney hosted one of the most successful Olympic Games."
+},
+
+{
+"sport":"Olympics",
+"difficulty":"Hard",
+"fact":"Nita Ambani became the first Indian woman elected as an IOC member in 2016.",
+"question":"Who became the first Indian woman elected as an IOC member in 2016?",
+"answer":"Nita Ambani",
+"explanation":"Nita Ambani joined the IOC in 2016."
+}
+]
